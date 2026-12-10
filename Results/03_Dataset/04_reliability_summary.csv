@@ -1,0 +1,4 @@
+Maximum Acceptable Infidelity,Minimum Required Fidelity (%),Acceptable Observations,Unacceptable Observations,Acceptable Percentage
+0.001,99.9,7781,55344,12.326336633663367
+0.01,99.0,20283,42842,32.13148514851485
+0.05,95.0,37359,25766,59.18257425742575

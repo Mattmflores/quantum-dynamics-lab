@@ -1,0 +1,11 @@
+Metric,Value
+Total observations,63125.0
+Unique trajectories,625.0
+Dataset variables,24.0
+Driving strength values,25.0
+Detuning values,25.0
+Time samples per trajectory,101.0
+Missing values,0.0
+Duplicate parameter combinations,0.0
+Generation duration (seconds),21.498
+Dataset memory usage (MB),10.294

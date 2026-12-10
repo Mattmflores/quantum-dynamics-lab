@@ -1,0 +1,6 @@
+Driving Strength,Detuning,Maximum Normalization Error,Minimum Probability,Maximum Probability,Passed
+0.02,0.0,2.9976021664879227e-15,0.0,1.0,True
+0.1,0.1,1.354472090042691e-14,0.0,1.0,True
+0.3,0.0,1.8607337892717624e-13,0.0,1.0,True
+0.5,-0.2,8.922862448912383e-13,0.0,1.0,True
+1.0,0.0,1.6015633264032658e-11,0.0,1.0,True

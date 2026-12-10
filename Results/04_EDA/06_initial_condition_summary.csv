@@ -1,0 +1,3 @@
+,Dataset,Observations,Mean Gate Infidelity,Median Gate Infidelity,Standard Deviation
+0,All Training Observations,63125,0.08772492437085466,0.030832372709896378,0.13360744354258006
+1,Nonzero Interaction Durations,62500,0.08860217361456318,0.031713915951237195,0.13398408070531306

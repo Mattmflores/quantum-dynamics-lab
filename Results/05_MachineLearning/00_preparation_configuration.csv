@@ -1,0 +1,9 @@
+,Algorithm,Feature Standardization
+0,Dummy Models,False
+1,Linear Regression,True
+2,Polynomial Regression,True
+3,Logistic Regression,True
+4,K-Nearest Neighbors,True
+5,Decision Trees,False
+6,Random Forest,False
+7,Gradient Boosting,False

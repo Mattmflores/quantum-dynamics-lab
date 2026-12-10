@@ -1,0 +1,4 @@
+Operator,Hermitian,Unitary,Squares to Identity
+X,True,True,True
+Y,True,True,True
+Z,True,True,True

@@ -1,0 +1,6 @@
+Test,Expected Fidelity,Calculated Fidelity,Passed
+Identical states,1.0,1.0,True
+Orthogonal states,0.0,0.0,True
+Opposite relative phases,0.0,5.004680467665246e-34,True
+Ground and superposition,0.5,0.4999999999999999,True
+Global phase difference,1.0,1.0,True

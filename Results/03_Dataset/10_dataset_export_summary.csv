@@ -1,0 +1,4 @@
+Dataset,Filename,Observations,Variables,File Size (MiB),Reload Validation
+Training,quantum_training.csv,63125,24,22.256733894348145,True
+Validation,quantum_validation.csv,10100,24,3.986509323120117,True
+Testing,quantum_testing.csv,10100,24,3.9885940551757812,True

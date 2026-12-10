@@ -1,0 +1,40 @@
+Category,Validation Test,Passed
+Structural,Expected observation count,True
+Structural,Expected trajectory count,True
+Structural,No missing values,True
+Structural,All numerical values are finite,True
+Structural,No duplicate parameter combinations,True
+Structural,Consistent trajectory sample counts,True
+Structural,Constant driving strength within trajectories,True
+Structural,Constant detuning within trajectories,True
+Structural,Consistent time sampling within trajectories,True
+Structural,Complete physical parameter grid,True
+Physical Parameters,g within prescribed domain,True
+Physical Parameters,delta within prescribed domain,True
+Physical Parameters,tau within prescribed domain,True
+Physical Parameters,Consistency of driving_frequency,True
+Physical Parameters,Consistency of rabi_frequency,True
+Physical Parameters,Consistency of nominal_rotation,True
+Physical Parameters,Consistency of relative_detuning,True
+Quantum Mechanics,Physical bounds of p_rwa,True
+Quantum Mechanics,Physical bounds of p_numerical,True
+Quantum Mechanics,Physical bounds of state_fidelity,True
+Quantum Mechanics,Physical bounds of state_infidelity,True
+Quantum Mechanics,Physical bounds of gate_fidelity,True
+Quantum Mechanics,Physical bounds of gate_infidelity,True
+Quantum Mechanics,Conservation of state probability,True
+Quantum Mechanics,Numerical propagator unitarity,True
+Quantum Mechanics,State fidelity and infidelity consistency,True
+Quantum Mechanics,Gate fidelity and infidelity consistency,True
+Approximation Errors,Consistency of error_full_pt,True
+Approximation Errors,Consistency of error_resonant_pt,True
+Approximation Errors,Consistency of error_rwa,True
+Approximation Errors,All approximation errors are nonnegative,True
+Initial Conditions,One initial observation per trajectory,True
+Initial Conditions,Zero initial transition probabilities and errors,True
+Initial Conditions,Unit initial state and gate fidelity,True
+Reliability,Correct classification for rwa_acceptable_99_9,True
+Reliability,Correct classification for rwa_acceptable_99,True
+Reliability,Correct classification for rwa_acceptable_95,True
+Reliability,Consistent nested reliability thresholds,True
+Numerical Convergence,All higher-precision trajectory comparisons passed,True

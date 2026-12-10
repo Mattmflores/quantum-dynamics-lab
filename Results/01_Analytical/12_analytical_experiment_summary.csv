@@ -1,0 +1,3 @@
+Experiment,Driving Strength,Maximum Full PT Probability,Maximum Near-Resonant PT Probability,Maximum RWA Probability,Mean Absolute Difference (Full PT vs RWA),Mean Absolute Difference (Near-Resonant PT vs RWA),Full PT Exceeds Physical Limit,Near-Resonant PT Exceeds Physical Limit
+Weak Driving,0.02,0.013342097015225204,0.0144,0.014331012573985199,0.00039318055086097194,1.3825768183599568e-05,False,False
+Stronger Driving,0.3,3.0019718284256705,3.2399999999999993,0.9999998594917001,0.5304974719735891,0.5191667058738215,True,True

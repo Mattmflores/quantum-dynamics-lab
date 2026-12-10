@@ -1,0 +1,4 @@
+Parameter,Minimum,Maximum,Number of Samples
+Driving Strength,0.02,1.0,25
+Frequency Detuning,-0.3,0.3,25
+Interaction Duration,0.0,50.0,101

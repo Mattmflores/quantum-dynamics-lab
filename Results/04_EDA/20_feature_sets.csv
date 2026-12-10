@@ -1,0 +1,4 @@
+,Feature Set,Number of Features,Features
+0,Base,3,"g, delta, tau"
+1,Physics-Informed,8,"g, delta, tau, rabi_frequency, nominal_rotation, relative_detuning, absolute_detuning, generalized_rotation"
+2,Phase-Enhanced,12,"g, delta, tau, rabi_frequency, nominal_rotation, relative_detuning, absolute_detuning, generalized_rotation, counter_rotating_sin, counter_rotating_cos, generalized_rotation_sin, generalized_rotation_cos"

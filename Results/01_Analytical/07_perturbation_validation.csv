@@ -1,0 +1,6 @@
+Test,Expected Probability,Calculated Probability,Passed
+Zero interaction time,0.0,0.0,True
+Zero driving strength,0.0,0.0,True
+Exact resonance,0.01,0.010000000000000002,True
+Exact resonance at longer duration,0.25,0.25,True
+Nonzero detuning,0.057462211766482536,0.057462211766482536,True

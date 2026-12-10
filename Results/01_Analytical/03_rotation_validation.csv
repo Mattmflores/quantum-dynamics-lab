@@ -1,0 +1,13 @@
+Operator,Angle (degrees),Unitary
+Rx,0.0,True
+Rx,90.0,True
+Rx,180.0,True
+Rx,360.0,True
+Ry,0.0,True
+Ry,90.0,True
+Ry,180.0,True
+Ry,360.0,True
+Rz,0.0,True
+Rz,90.0,True
+Rz,180.0,True
+Rz,360.0,True

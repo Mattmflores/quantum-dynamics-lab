@@ -1,0 +1,6 @@
+Driving Strength,Detuning,Interaction Duration,Hermitian
+0.0,0.0,0.0,True
+0.1,0.0,10.0,True
+0.3,0.2,20.0,True
+0.5,-0.2,30.0,True
+1.0,0.0,50.0,True

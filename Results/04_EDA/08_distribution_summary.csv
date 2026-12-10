@@ -1,0 +1,9 @@
+,Metric,Value
+0,Mean Gate Infidelity,0.08772492437085466
+1,Median Gate Infidelity,0.030832372709896378
+2,Gate Infidelity Skewness,2.3398464746373175
+3,Gate Infidelity Excess Kurtosis,5.483930195081816
+4,90th Percentile,0.2573512016373757
+5,95th Percentile,0.3968077809921972
+6,99th Percentile,0.6348554858012129
+7,Maximum Gate Infidelity,0.6666666543384195

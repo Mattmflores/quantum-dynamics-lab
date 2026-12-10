@@ -1,0 +1,25 @@
+,Variable,Data Type,Unique Values,Missing Values
+0,trajectory_id,int64,625,0
+1,g,float64,25,0
+2,delta,float64,25,0
+3,tau,float64,101,0
+4,driving_frequency,float64,25,0
+5,rabi_frequency,float64,378,0
+6,nominal_rotation,float64,2489,0
+7,relative_detuning,float64,601,0
+8,p_full_pt,float64,62501,0
+9,p_resonant_pt,float64,47028,0
+10,p_rwa,float64,36110,0
+11,p_numerical,float64,62501,0
+12,error_full_pt,float64,62501,0
+13,error_resonant_pt,float64,62501,0
+14,error_rwa,float64,62501,0
+15,state_fidelity,float64,62501,0
+16,state_infidelity,float64,62501,0
+17,gate_fidelity,float64,62501,0
+18,gate_infidelity,float64,62501,0
+19,normalization_error,float64,16191,0
+20,unitarity_error,float64,62501,0
+21,rwa_acceptable_99_9,bool,2,0
+22,rwa_acceptable_99,bool,2,0
+23,rwa_acceptable_95,bool,2,0

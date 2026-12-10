@@ -1,0 +1,8 @@
+Test,Expected Probability,Calculated Probability,Passed
+Zero interaction time,0.0,0.0,True
+Zero driving strength,0.0,0.0,True
+Zero generalized Rabi frequency,0.0,0.0,True
+Resonant pi pulse,1.0,1.0,True
+Resonant half-pi pulse,0.5,0.4999999999999999,True
+Complete Rabi cycle,0.0,1.4997597826618576e-32,True
+Equal driving and detuning,0.5,0.4999999999999998,True

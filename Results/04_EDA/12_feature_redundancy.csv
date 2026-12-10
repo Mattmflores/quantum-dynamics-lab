@@ -1,0 +1,5 @@
+,Feature 1,Feature 2,Pearson Correlation,Spearman Correlation
+0,g,rabi_frequency,0.9870381726333595,0.9874668801994677
+1,delta,driving_frequency,-0.9999999999999989,-1.0
+2,delta,relative_detuning,0.4647583581899736,0.9171961713173544
+3,driving_frequency,relative_detuning,-0.46475835818997224,-0.9171961713173544

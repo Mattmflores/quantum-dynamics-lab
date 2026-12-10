@@ -1,0 +1,6 @@
+Test,Expected Fidelity,Calculated Fidelity,Passed
+Identical gates,1.0,1.0,True
+X gate and pi pulse,1.0,1.0,True
+Identity and X gate,0.3333333333333333,0.3333333333333333,True
+Identity and half-pi rotation,0.6666666666666666,0.6666666666666666,True
+Global phase difference,1.0,1.0,True
