@@ -1,0 +1,4 @@
+Dataset,Observations,Physical Trajectories,Overlapping Testing Trajectories
+Training,63125,625,0.0
+Validation,10100,100,0.0
+Testing,10100,100,

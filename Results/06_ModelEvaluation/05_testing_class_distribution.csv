@@ -1,0 +1,4 @@
+Required Fidelity (%),Infidelity Threshold,Testing Observations,Acceptable Observations,Unacceptable Observations,Acceptable Observations (%)
+99.9,0.001,10100,998,9102,9.881188118811881
+99.0,0.01,10100,3261,6839,32.28712871287129
+95.0,0.05,10100,5961,4139,59.01980198019802

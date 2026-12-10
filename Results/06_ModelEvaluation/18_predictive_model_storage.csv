@@ -1,0 +1,7 @@
+Object,Serialized Size (Bytes),Serialized Size (KiB),Serialized Size (MiB)
+Trilinear Interpolator,506858,494.978515625,0.48337745666503906
+Optimized Gradient Boosting Regressor,2895241,2827.3837890625,2.7611169815063477
+Gradient Boosting Classifier (99.9%),2895481,2827.6181640625,2.761345863342285
+Gradient Boosting Classifier (99%),1461881,1427.6181640625,1.3941583633422852
+Gradient Boosting Classifier (95%),1461881,1427.6181640625,1.3941583633422852
+Combined Classification Bundle,5815060,5678.76953125,5.545673370361328

@@ -1,0 +1,37 @@
+Task,Method,Workload,Repetition,Observations,Total Time (s),Mean Time per Observation (s),Median Individual Query Time (s)
+Regression,Full Numerical Solution,Individual Queries,1,20,0.36878362635616213,0.018439181317808105,0.021809353958815336
+Regression,Full Numerical Solution,Complete Trajectory Batch,1,1010,0.35801466705743223,0.0003544699673835963,
+Regression,Full Numerical Solution,Individual Queries,2,20,0.40475804219022393,0.020237902109511197,0.023062875028699636
+Regression,Full Numerical Solution,Complete Trajectory Batch,2,1010,0.3545564579544589,0.0003510459979747118,
+Regression,Full Numerical Solution,Individual Queries,3,20,0.3793352907523513,0.018966764537617566,0.02194106247043237
+Regression,Full Numerical Solution,Complete Trajectory Batch,3,1010,0.37177270906977355,0.00036809179115819166,
+Regression,Trilinear Interpolation,Individual Queries,1,20,0.003289914922788739,0.00016449574613943695,0.0001568330335430801
+Regression,Trilinear Interpolation,Complete Trajectory Batch,1,1010,0.00026650005020201206,2.638614358435763e-07,
+Regression,Trilinear Interpolation,Individual Queries,2,20,0.003008039086125791,0.00015040195430628955,0.00014985399320721626
+Regression,Trilinear Interpolation,Complete Trajectory Batch,2,1010,0.0002785420510917902,2.757842090017725e-07,
+Regression,Trilinear Interpolation,Individual Queries,3,20,0.0030150848906487226,0.00015075424453243614,0.00014910404570400715
+Regression,Trilinear Interpolation,Complete Trajectory Batch,3,1010,0.00025258399546146393,2.500831638232316e-07,
+Regression,Optimized Gradient Boosting,Individual Queries,1,20,0.7192659577121958,0.03596329788560979,0.035913395520765334
+Regression,Optimized Gradient Boosting,Complete Trajectory Batch,1,1010,0.03914454102050513,3.875697130743082e-05,
+Regression,Optimized Gradient Boosting,Individual Queries,2,20,0.7188755403039977,0.035943777015199886,0.03593735402682796
+Regression,Optimized Gradient Boosting,Complete Trajectory Batch,2,1010,0.0400724170031026,3.9675660399111483e-05,
+Regression,Optimized Gradient Boosting,Individual Queries,3,20,0.7142559611238539,0.03571279805619269,0.035622416995465755
+Regression,Optimized Gradient Boosting,Complete Trajectory Batch,3,1010,0.03986520797479898,3.947050294534552e-05,
+Classification,Trilinear Interpolation,Individual Queries,1,20,0.0031506692757830024,0.0001575334637891501,0.000154604553245008
+Classification,Trilinear Interpolation,Complete Trajectory Batch,1,1010,0.00026004097890108824,2.5746631574365174e-07,
+Classification,Trilinear Interpolation,Individual Queries,2,20,0.003055545035749674,0.0001527772517874837,0.0001518959761597216
+Classification,Trilinear Interpolation,Complete Trajectory Batch,2,1010,0.00025737506803125143,2.54826800030942e-07,
+Classification,Trilinear Interpolation,Individual Queries,3,20,0.002994916867464781,0.00014974584337323904,0.00014897948130965233
+Classification,Trilinear Interpolation,Complete Trajectory Batch,3,1010,0.0002504590665921569,2.479792738536207e-07,
+Classification,Threshold-Optimized Gradient Boosting,Individual Queries,1,20,2.3141502485377714,0.11570751242688856,0.10726902104215696
+Classification,Threshold-Optimized Gradient Boosting,Complete Trajectory Batch,1,1010,0.12683258298784494,0.00012557681483945044,
+Classification,Threshold-Optimized Gradient Boosting,Individual Queries,2,20,2.1997274578316137,0.10998637289158068,0.10762706253444776
+Classification,Threshold-Optimized Gradient Boosting,Complete Trajectory Batch,2,1010,0.11758820805698633,0.0001164239683732538,
+Classification,Threshold-Optimized Gradient Boosting,Individual Queries,3,20,2.1268367511220276,0.10634183755610138,0.10633968748152256
+Classification,Threshold-Optimized Gradient Boosting,Complete Trajectory Batch,3,1010,0.11895720893517137,0.00011777941478729838,
+Classification,Regression-Derived Classification,Individual Queries,1,20,0.7818154571577907,0.03909077285788953,0.0360242499737069
+Classification,Regression-Derived Classification,Complete Trajectory Batch,1,1010,0.03910762502346188,3.872042081530879e-05,
+Classification,Regression-Derived Classification,Individual Queries,2,20,0.8269671691814438,0.041348358459072185,0.03663089545443654
+Classification,Regression-Derived Classification,Complete Trajectory Batch,2,1010,0.03988720790948719,3.9492285058898206e-05,
+Classification,Regression-Derived Classification,Individual Queries,3,20,0.7192634178791195,0.035963170893955974,0.03593149996595457
+Classification,Regression-Derived Classification,Complete Trajectory Batch,3,1010,0.03942337492480874,3.9033044480008656e-05,

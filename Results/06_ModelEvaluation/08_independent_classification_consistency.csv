@@ -1,0 +1,5 @@
+Method,99% Accepted but 95% Rejected,99.9% Accepted but 99% Rejected,Total Inconsistent Observations
+Default Gradient Boosting,0,0,0
+Threshold-Optimized Gradient Boosting,0,0,0
+Regression-Derived Classification,0,0,0
+Trilinear Interpolation,0,0,0
