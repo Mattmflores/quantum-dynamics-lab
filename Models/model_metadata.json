@@ -1,0 +1,195 @@
+{
+    "Project": "Quantum Dynamics Lab",
+    "Research Scope": "Prediction of rotating-wave approximation gate infidelity in an idealized driven single-qubit system.",
+    "Random Seed": 42,
+    "Training Observations": 63125,
+    "Validation Observations": 10100,
+    "Testing Observations": 10100,
+    "Training Trajectories": 625,
+    "Validation Trajectories": 100,
+    "Testing Trajectories": 100,
+    "Base Input Order": [
+        "g",
+        "delta",
+        "tau"
+    ],
+    "Physical Parameter Domain": {
+        "g": {
+            "minimum": 0.02,
+            "maximum": 1.0,
+            "training_grid_values": 25
+        },
+        "delta": {
+            "minimum": -0.3,
+            "maximum": 0.3,
+            "training_grid_values": 25
+        },
+        "tau": {
+            "minimum": 0.0,
+            "maximum": 50.0,
+            "training_grid_values": 101
+        }
+    },
+    "Physical Parameters Are Dimensionless": true,
+    "Feature Sets": {
+        "Base": [
+            "g",
+            "delta",
+            "tau"
+        ],
+        "Physics-Informed": [
+            "g",
+            "delta",
+            "tau",
+            "rabi_frequency",
+            "nominal_rotation",
+            "relative_detuning",
+            "absolute_detuning",
+            "generalized_rotation"
+        ],
+        "Phase-Enhanced": [
+            "g",
+            "delta",
+            "tau",
+            "rabi_frequency",
+            "nominal_rotation",
+            "relative_detuning",
+            "absolute_detuning",
+            "generalized_rotation",
+            "counter_rotating_sin",
+            "counter_rotating_cos",
+            "generalized_rotation_sin",
+            "generalized_rotation_cos"
+        ]
+    },
+    "Feature Construction": "Use engineer_physics_features defined in Research/SingleQubitDynamics.ipynb. Preserve the exported feature order.",
+    "Regression": {
+        "Model": "Optimized Gradient Boosting",
+        "Feature Set": "Phase-Enhanced",
+        "Parameters": {
+            "categorical_features": "from_dtype",
+            "early_stopping": false,
+            "interaction_cst": null,
+            "l2_regularization": 0.0,
+            "learning_rate": 0.1,
+            "loss": "squared_error",
+            "max_bins": 255,
+            "max_depth": null,
+            "max_features": 1.0,
+            "max_iter": 400,
+            "max_leaf_nodes": 63,
+            "min_samples_leaf": 20,
+            "monotonic_cst": null,
+            "n_iter_no_change": 10,
+            "quantile": null,
+            "random_state": 42,
+            "scoring": "loss",
+            "tol": 1e-07,
+            "validation_fraction": 0.1,
+            "verbose": 0,
+            "warm_start": false
+        },
+        "Prediction Bounds": [
+            0.0,
+            0.6666666666666666
+        ],
+        "Testing MAE": 0.0046610940304640126,
+        "Testing RMSE": 0.008101114002785098,
+        "Testing R2": 0.995359544563788
+    },
+    "Classification": {
+        "Model": "Gradient Boosting",
+        "Feature Set": "Phase-Enhanced",
+        "Decision Thresholds": {
+            "99.9": 0.986,
+            "99.0": 0.748,
+            "95.0": 0.55
+        },
+        "Infidelity Thresholds": {
+            "99.9": 0.001,
+            "99.0": 0.01,
+            "95.0": 0.05
+        },
+        "Decision Rule": "Accept when the model score is strictly greater than the frozen decision threshold and all less restrictive fidelity requirements are accepted.",
+        "Scores Calibrated as Probabilities": false,
+        "Preferred Validation Methods": {
+            "99.9": "Trilinear Interpolation",
+            "99.0": "Trilinear Interpolation",
+            "95.0": "Threshold-Optimized Gradient Boosting"
+        }
+    },
+    "Interpolation": {
+        "Method": "Trilinear Interpolation",
+        "Grid Axis Order": [
+            "g",
+            "delta",
+            "tau"
+        ],
+        "Grid Shape": [
+            25,
+            25,
+            101
+        ],
+        "Grid Storage Order": "C",
+        "Number of Grid Values": 63125,
+        "Testing MAE": 0.006610217145613769
+    },
+    "Software Environment": {
+        "Python": "3.11.18",
+        "Python Implementation": "CPython",
+        "Operating System": "Darwin",
+        "Operating System Version": "25.3.0",
+        "Processor Architecture": "arm64",
+        "NumPy": "2.4.6",
+        "Pandas": "3.1.2",
+        "SciPy": "1.17.1",
+        "Scikit-Learn": "1.9.1",
+        "Joblib": "1.6.0"
+    },
+    "Exported Files": [
+        {
+            "Resource": "Gradient Boosting Regression Bundle",
+            "File": "rwa_infidelity_regressor.joblib",
+            "Size (Bytes)": 2895633,
+            "Size (MiB)": 2.761490821838379,
+            "SHA256": "e4be7ad6d6a7026c8f31f3ae2cf9f84606da06bd33826435fa5727f976a88384"
+        },
+        {
+            "Resource": "Gradient Boosting Classification Bundle",
+            "File": "rwa_reliability_classifiers.joblib",
+            "Size (Bytes)": 5815311,
+            "Size (MiB)": 5.545912742614746,
+            "SHA256": "367b7d9de5f36a292becaec5721d93731bfc9bad8cbc611030ed77eb110360c9"
+        },
+        {
+            "Resource": "Trilinear Interpolator",
+            "File": "rwa_trilinear_interpolator.joblib",
+            "Size (Bytes)": 506858,
+            "Size (MiB)": 0.48337745666503906,
+            "SHA256": "8a1ed49928b391a074866eed15685fa8893061537c7417745c15687c2381c6ba"
+        },
+        {
+            "Resource": "Portable Interpolation Grid",
+            "File": "rwa_interpolation_grid.npz",
+            "Size (Bytes)": 475427,
+            "Size (MiB)": 0.4534025192260742,
+            "SHA256": "43016c4e7cfe4b03008f89bac1d0f87506adb09238b8db22399311e9d3e7f2b2"
+        },
+        {
+            "Resource": "Reference Predictions",
+            "File": "reference_predictions.csv",
+            "Size (Bytes)": 10400,
+            "Size (MiB)": 0.009918212890625,
+            "SHA256": "3ba6949f3926dca5d7f8b58a6f5b4c44418c0ed2ca7b16e86db92dc729c69be5"
+        }
+    ],
+    "Limitations": [
+        "Predictions are restricted to the investigated physical parameter domain.",
+        "Models have not been experimentally validated against physical quantum hardware.",
+        "Classification scores are not guaranteed probabilities of physical reliability.",
+        "Regression predictions require physical clipping.",
+        "Preferred classification methods are separate comparisons, not a validated hybrid predictor.",
+        "Python model files are not native iOS models.",
+        "Feature construction must be reproduced before using the exported machine learning models."
+    ]
+}

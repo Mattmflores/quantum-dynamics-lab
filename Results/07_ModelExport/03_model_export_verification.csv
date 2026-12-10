@@ -1,0 +1,11 @@
+Resource,Observations Verified,Maximum Absolute Difference,Verification Passed
+Gradient Boosting Raw Regression Predictions,10100,0.0,True
+Gradient Boosting Bounded Regression Predictions,10100,0.0,True
+Reloaded Trilinear Interpolator,10100,0.0,True
+Reconstructed Interpolation Grid,10100,0.0,True
+Classification Scores (95%),10100,0.0,True
+Conservative Classification (95%),10100,0.0,True
+Classification Scores (99%),10100,0.0,True
+Conservative Classification (99%),10100,0.0,True
+Classification Scores (99.9%),10100,0.0,True
+Conservative Classification (99.9%),10100,0.0,True

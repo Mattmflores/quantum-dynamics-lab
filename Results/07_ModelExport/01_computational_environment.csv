@@ -1,0 +1,11 @@
+Component,Version or Description
+Python,3.11.18
+Python Implementation,CPython
+Operating System,Darwin
+Operating System Version,25.3.0
+Processor Architecture,arm64
+NumPy,2.4.6
+Pandas,3.1.2
+SciPy,1.17.1
+Scikit-Learn,1.9.1
+Joblib,1.6.0

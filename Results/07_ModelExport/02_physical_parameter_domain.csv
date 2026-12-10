@@ -1,0 +1,4 @@
+Parameter,minimum,maximum,training_grid_values
+g,0.02,1.0,25
+delta,-0.3,0.3,25
+tau,0.0,50.0,101
