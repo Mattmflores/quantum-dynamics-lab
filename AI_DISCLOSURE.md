@@ -10,19 +10,12 @@ The research was directed by the author, with the objective of investigating qua
 
 ## Artificial Intelligence Assistance
 
-OpenAI's ChatGPT was used extensively to assist with:
+OpenAI's ChatGPT was used to assist with:
 
-- Refinement of the research question and objectives.
-- Explanation and development of mathematical derivations.
 - Numerical simulation implementation.
 - Python code generation and debugging.
-- Dataset generation and validation methodology.
-- Exploratory data analysis and visualization.
-- Physics-informed feature engineering.
-- Machine learning model development and evaluation.
 - Interpretation of computational results.
 - Research documentation and organization.
-- Identification of methodological limitations and potential future investigations.
 
 ## Author Contributions
 
