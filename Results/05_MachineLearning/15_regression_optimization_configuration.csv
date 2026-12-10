@@ -1,0 +1,4 @@
+Model,Feature Set,Candidate Configurations,Cross-Validation Folds,Cross-Validation Fits,Parameter Grid
+Gradient Boosting,Phase-Enhanced,4,5,20,"{'model__max_iter': [200, 400], 'model__max_leaf_nodes': [31, 63]}"
+K-Nearest Neighbors,Phase-Enhanced,4,5,20,"{'model__n_neighbors': [3, 5, 9, 15]}"
+Random Forest,Phase-Enhanced,4,5,20,"{'model__max_depth': [18, 24], 'model__min_samples_leaf': [1, 2]}"

@@ -1,0 +1,4 @@
+Model,Feature Set,Required Fidelity (%),Infidelity Threshold,Candidate Configurations,Cross-Validation Folds,Cross-Validation Fits,Optimization Metric,Parameter Grid
+Gradient Boosting,Phase-Enhanced,99.9,0.001,4,5,20,Balanced Accuracy,"{'model__max_iter': [200, 400], 'model__max_leaf_nodes': [31, 63]}"
+Gradient Boosting,Phase-Enhanced,99.0,0.01,4,5,20,Balanced Accuracy,"{'model__max_iter': [200, 400], 'model__max_leaf_nodes': [31, 63]}"
+Gradient Boosting,Phase-Enhanced,95.0,0.05,4,5,20,Balanced Accuracy,"{'model__max_iter': [200, 400], 'model__max_leaf_nodes': [31, 63]}"

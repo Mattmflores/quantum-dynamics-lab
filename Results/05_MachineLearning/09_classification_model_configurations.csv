@@ -1,0 +1,6 @@
+Model,Configuration,Standardization
+Logistic Regression,"L2 regularization, max iterations=2000",True
+K-Nearest Neighbors,"Neighbors=5, distance weighting",True
+Decision Tree,"Max depth=15, min leaf=3",False
+Random Forest,"Trees=100, max depth=18, min leaf=2",False
+Gradient Boosting,"Histogram-based, iterations=200, learning rate=0.1, max leaves=31, min leaf=20, early stopping disabled",False
